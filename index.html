@@ -1,14 +1,14 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Synapse CRM — Gestão inteligente para corretores de seguros</title>
-  <meta name="description" content="O Synapse CRM é a plataforma completa para corretores de seguros: leads, apólices, renovações e SDR com IA. Experimente grátis." />
+  <title>Synapse CRM — CRM feito para corretores de seguros</title>
+  <meta name="description" content="O Synapse CRM organiza seus leads, apólices e boletos num lugar só e avisa antes do vencimento — sem depender de planilha, caderno ou memória." />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Synapse CRM para Corretores de Seguros" />
-  <meta property="og:description" content="Gerencie leads, apólices e renovações em um único lugar. CRM feito para corretores." />
+  <meta property="og:title" content="Synapse CRM — Não perca mais uma renovação por falta de aviso" />
+  <meta property="og:description" content="CRM feito para corretores de seguros: leads, funil, apólices, boletos e financeiro num lugar só. Piloto de 30 dias sem cartão." />
   <meta property="og:type" content="website" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -55,21 +55,19 @@
     <div class="max-w-6xl mx-auto px-5">
       <div class="flex items-center justify-between h-16 md:h-20">
         <a href="#topo" class="flex items-center gap-2.5">
-          <span class="w-9 h-9 md:w-10 md:h-10 logo-slot"></span>
+          <span class="w-9 h-9 md:w-10 md:h-10 rounded-xl overflow-hidden logo-slot"></span>
           <span class="font-display font-extrabold tracking-tight text-lg md:text-xl">Synapse <span class="text-sky-500 font-semibold">CRM</span></span>
         </a>
 
         <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
-          <a href="#seguros" class="hover:text-white transition-colors">Seguros</a>
-          <a href="#simulador" class="hover:text-white transition-colors">Simular</a>
-          <a href="#diferenciais" class="hover:text-white transition-colors">Diferenciais</a>
-          <a href="#sobre" class="hover:text-white transition-colors">Sobre</a>
-          <a href="#depoimentos" class="hover:text-white transition-colors">Depoimentos</a>
-          <a href="#contato" class="hover:text-white transition-colors">Contato</a>
+          <a href="#como-funciona" class="hover:text-white transition-colors">Como funciona</a>
+          <a href="#funcionalidades" class="hover:text-white transition-colors">Funcionalidades</a>
+          <a href="#piloto" class="hover:text-white transition-colors">Piloto 30 dias</a>
+          <a href="#faq" class="hover:text-white transition-colors">Dúvidas</a>
         </nav>
 
-        <a href="#cotacao" class="hidden md:inline-flex items-center gap-2 bg-sky-500 hover:bg-sky-600 text-white font-semibold text-sm px-5 py-2.5 rounded-full transition-colors">
-          Fazer cotação
+        <a href="#piloto" class="hidden md:inline-flex items-center gap-2 bg-sky-500 hover:bg-sky-600 text-white font-semibold text-sm px-5 py-2.5 rounded-full transition-colors">
+          Testar 30 dias grátis
         </a>
 
         <button id="menu-btn" class="md:hidden p-2 text-white" aria-label="Menu">
@@ -81,13 +79,11 @@
     <!-- Mobile menu -->
     <div id="mobile-menu" class="md:hidden hidden bg-navy-900 border-t border-white/10">
       <nav class="max-w-6xl mx-auto px-5 py-4 flex flex-col gap-1 text-slate-200">
-        <a href="#seguros" class="py-2.5 border-b border-white/5">Seguros</a>
-        <a href="#simulador" class="py-2.5 border-b border-white/5">Simular</a>
-        <a href="#diferenciais" class="py-2.5 border-b border-white/5">Diferenciais</a>
-        <a href="#sobre" class="py-2.5 border-b border-white/5">Sobre</a>
-        <a href="#depoimentos" class="py-2.5 border-b border-white/5">Depoimentos</a>
-        <a href="#contato" class="py-2.5">Contato</a>
-        <a href="#cotacao" class="mt-3 text-center bg-sky-500 text-white font-semibold px-5 py-3 rounded-full">Fazer cotação</a>
+        <a href="#como-funciona" class="py-2.5 border-b border-white/5">Como funciona</a>
+        <a href="#funcionalidades" class="py-2.5 border-b border-white/5">Funcionalidades</a>
+        <a href="#piloto" class="py-2.5 border-b border-white/5">Piloto 30 dias</a>
+        <a href="#faq" class="py-2.5">Dúvidas</a>
+        <a href="#piloto" class="mt-3 text-center bg-sky-500 text-white font-semibold px-5 py-3 rounded-full">Testar 30 dias grátis</a>
       </nav>
     </div>
   </header>
@@ -96,79 +92,78 @@
   <section id="topo" class="hero-gradient relative overflow-hidden pt-28 md:pt-36 pb-20 md:pb-28">
     <div class="absolute -top-24 -right-24 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl"></div>
     <div class="max-w-6xl mx-auto px-5 relative">
-      <!-- Faixa de campanha (controlada pelo painel do CRM) -->
-      <a id="campaign-bar" href="#" class="hidden group mb-8 md:mb-10 rounded-2xl bg-sky-500/15 border border-sky-400/30 px-5 py-3 items-center justify-center gap-3 text-center hover:bg-sky-500/25 transition-colors">
-        <span class="shrink-0 text-xs font-bold uppercase tracking-wider bg-sky-500 text-white px-2 py-0.5 rounded-full">Campanha</span>
+      <!-- Faixa de campanha editável pelo CRM (Minha Página) -->
+      <a id="campaign-bar" href="#piloto" class="hidden group mb-8 md:mb-10 rounded-2xl bg-sky-500/15 border border-sky-400/30 px-5 py-3 items-center justify-center gap-3 text-center hover:bg-sky-500/25 transition-colors">
         <span id="campaign-text" class="text-sm md:text-base font-semibold text-white"></span>
-        <span class="shrink-0 text-sky-300 group-hover:translate-x-0.5 transition-transform">→</span>
       </a>
+
       <div class="grid md:grid-cols-2 gap-12 items-center">
         <div>
           <span class="inline-flex items-center gap-2 glass text-sky-300 text-xs font-semibold px-3 py-1.5 rounded-full mb-6">
             <span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>
             CRM feito para corretores de seguros
           </span>
-          <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-[1.08] tracking-tight">
-            Gerencie seus leads e apólices com <span class="text-sky-500">inteligência</span>
+          <h1 class="text-4xl md:text-5xl lg:text-[3.25rem] font-extrabold leading-[1.1] tracking-tight">
+            Não perca mais uma <span class="text-sky-500">renovação</span> por falta de aviso.
           </h1>
-          <p class="mt-6 text-lg text-slate-300 max-w-lg">
-            O Synapse CRM centraliza leads, apólices, renovações e atendimento SDR em uma única plataforma. Simples, rápido e feito para o dia a dia do corretor.
+          <p class="mt-6 text-lg text-slate-300 max-w-xl leading-relaxed">
+            O Synapse CRM organiza seus leads, apólices e boletos num lugar só e avisa antes do vencimento — para você cuidar da carteira sem depender de planilha, caderno ou memória.
           </p>
           <div class="mt-8 flex flex-col sm:flex-row gap-3">
-            <a href="#cotacao" class="inline-flex justify-center items-center gap-2 bg-sky-500 hover:bg-sky-600 text-white font-semibold px-7 py-3.5 rounded-full transition-colors">
-              Experimentar grátis
+            <a href="#piloto" class="inline-flex justify-center items-center gap-2 bg-sky-500 hover:bg-sky-600 text-white font-semibold px-7 py-3.5 rounded-full transition-colors">
+              Testar 30 dias grátis
             </a>
-            <a id="wa-hero" href="#" target="_blank" rel="noopener" class="inline-flex justify-center items-center gap-2 glass hover:bg-white/10 text-white font-semibold px-7 py-3.5 rounded-full transition-colors">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38a9.86 9.86 0 0 0 4.74 1.2h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.09c-.25.7-1.44 1.33-1.99 1.36-.53.06-1.03.28-3.48-.72-2.94-1.16-4.83-4.14-4.98-4.33-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.47.12.64-.07.17-.2.73-.85.92-1.14.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg>
-              Falar com a gente
+            <a href="#como-funciona" class="inline-flex justify-center items-center gap-2 glass hover:bg-white/10 text-white font-semibold px-7 py-3.5 rounded-full transition-colors">
+              Ver como funciona
             </a>
           </div>
 
-          <div class="mt-10 flex items-center gap-6 text-sm text-slate-400">
-            <div class="flex items-center gap-2">
-              <div class="flex -space-x-2">
-                <span class="w-8 h-8 rounded-full bg-sky-500/80 border-2 border-navy"></span>
-                <span class="w-8 h-8 rounded-full bg-sky-400/80 border-2 border-navy"></span>
-                <span class="w-8 h-8 rounded-full bg-slate-300/80 border-2 border-navy"></span>
-              </div>
-              <span>Corretores que já usam o Synapse</span>
-            </div>
-          </div>
+          <p class="mt-5 text-sm text-slate-400">
+            Sem cartão de crédito · Sua carteira importada com ajuda · Suporte humano
+          </p>
         </div>
 
-        <!-- Card visual -->
+        <!-- Card resumo do fluxo real -->
         <div class="relative">
-          <div class="glass rounded-3xl p-8 md:p-10 relative">
-            <div class="w-20 h-20 mx-auto logo-slot"></div>
-            <p class="text-center font-display font-bold text-2xl mt-4">Synapse CRM</p>
-            <p class="text-center text-sky-300 text-xs tracking-[0.3em] uppercase mt-1">Leads · Apólices · Renovações</p>
+          <div class="glass rounded-3xl p-7 md:p-9 relative">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl overflow-hidden logo-slot"></div>
+                <div>
+                  <p class="font-display font-bold text-lg text-white">Synapse CRM</p>
+                  <p class="text-[11px] text-sky-300 uppercase tracking-wider">Carteira do Corretor</p>
+                </div>
+              </div>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 font-semibold">Na nuvem · LGPD</span>
+            </div>
 
-            <div class="grid grid-cols-3 gap-3 mt-8 text-center">
-              <div class="bg-white/5 rounded-2xl py-4">
-                <p class="text-2xl font-extrabold text-white">100%</p><p class="text-[11px] text-slate-400 mt-1">focado em<br>corretores</p>
+            <div class="mt-6 space-y-3">
+              <div class="bg-white/5 rounded-2xl p-4 flex items-center justify-between">
+                <div>
+                  <p class="text-xs text-slate-400">Etapa 1</p>
+                  <p class="font-semibold text-white">Lead entra e vai para o funil</p>
+                </div>
+                <span class="text-sky-400 text-sm font-bold">Funil →</span>
               </div>
-              <div class="bg-white/5 rounded-2xl py-4">
-                <p class="text-2xl font-extrabold text-white">SDR</p><p class="text-[11px] text-slate-400 mt-1">com IA<br>integrado</p>
+              <div class="bg-white/5 rounded-2xl p-4 flex items-center justify-between">
+                <div>
+                  <p class="text-xs text-slate-400">Etapa 2</p>
+                  <p class="font-semibold text-white">Venda ganha gera apólice e boletos</p>
+                </div>
+                <span class="text-emerald-400 text-sm font-bold">Automático ✓</span>
               </div>
-              <div class="bg-white/5 rounded-2xl py-4">
-                <p class="text-2xl font-extrabold text-white">∞</p><p class="text-[11px] text-slate-400 mt-1">leads e<br>apólices</p>
+              <div class="bg-white/5 rounded-2xl p-4 flex items-center justify-between">
+                <div>
+                  <p class="text-xs text-slate-400">Etapa 3</p>
+                  <p class="font-semibold text-white">Alertas de renovação e parcelas</p>
+                </div>
+                <span class="text-amber-300 text-sm font-bold">No painel</span>
               </div>
             </div>
 
-            <div class="mt-8 flex items-center justify-center gap-2 text-slate-300 text-sm">
-              <span class="text-slate-400">Integrado com</span>
-              <span class="font-display font-bold text-white">WhatsApp</span>
-              <span class="text-slate-500">·</span>
-              <span class="text-slate-300">E-mail</span>
-              <span class="text-slate-500">·</span>
-              <span class="text-slate-300">Vercel</span>
-            </div>
-          </div>
-          <div class="absolute -bottom-5 -left-5 glass rounded-2xl px-4 py-3 flex items-center gap-3 shadow-xl">
-            <span class="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center">✓</span>
-            <div class="text-xs">
-              <p class="font-semibold text-white">Lead convertido</p>
-              <p class="text-slate-400">em apólice ativa</p>
+            <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
+              <span>Importação via planilha (CSV)</span>
+              <span>Cliente 360 · Financeiro</span>
             </div>
           </div>
         </div>
@@ -176,201 +171,154 @@
     </div>
   </section>
 
-  <!-- ===== Faixa de confiança ===== -->
-  <div class="bg-navy-900 border-y border-white/5">
-    <div class="max-w-6xl mx-auto px-5 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-      <div><p class="font-display font-bold text-xl text-white">Leads</p><p class="text-xs text-slate-400 mt-1">do funil ao fechamento</p></div>
-      <div><p class="font-display font-bold text-xl text-white">Apólices</p><p class="text-xs text-slate-400 mt-1">controle total na palma</p></div>
-      <div><p class="font-display font-bold text-xl text-white">SDR com IA</p><p class="text-xs text-slate-400 mt-1">pré-atendimento 24h</p></div>
-      <div><p class="font-display font-bold text-xl text-white">Relatórios</p><p class="text-xs text-slate-400 mt-1">decisões mais rápidas</p></div>
-    </div>
-  </div>
+  <!-- ===== A Dor ===== -->
+  <section class="py-16 md:py-24 bg-navy-900 border-y border-white/5">
+    <div class="max-w-5xl mx-auto px-5">
+      <div class="fade-up max-w-3xl">
+        <p class="text-sky-400 font-semibold text-sm uppercase tracking-wider">O problema do dia a dia</p>
+        <h2 class="text-3xl md:text-4xl font-extrabold mt-2 leading-tight">
+          Corretor não perde cliente só para o concorrente. Perde para o esquecimento.
+        </h2>
+      </div>
 
-  <!-- ===== Seguros ===== -->
-  <section id="seguros" class="py-20 md:py-28 bg-white text-navy">
+      <div class="grid sm:grid-cols-2 gap-4 mt-10">
+        <div class="fade-up glass rounded-2xl p-5 flex items-start gap-3">
+          <span class="text-amber-400 font-bold text-lg">01</span>
+          <p class="text-slate-200 text-sm leading-relaxed">Apólice vence e ninguém avisou o cliente a tempo.</p>
+        </div>
+        <div class="fade-up glass rounded-2xl p-5 flex items-start gap-3">
+          <span class="text-amber-400 font-bold text-lg">02</span>
+          <p class="text-slate-200 text-sm leading-relaxed">Boleto atrasa e você só descobre quando o cliente reclama.</p>
+        </div>
+        <div class="fade-up glass rounded-2xl p-5 flex items-start gap-3">
+          <span class="text-amber-400 font-bold text-lg">03</span>
+          <p class="text-slate-200 text-sm leading-relaxed">Lead fica parado no WhatsApp e some no meio das conversas.</p>
+        </div>
+        <div class="fade-up glass rounded-2xl p-5 flex items-start gap-3">
+          <span class="text-amber-400 font-bold text-lg">04</span>
+          <p class="text-slate-200 text-sm leading-relaxed">Comissão do mês é uma conta feita na mão, sempre com dúvida.</p>
+        </div>
+      </div>
+
+      <p class="fade-up mt-8 text-sky-300 font-semibold text-base">
+        O Synapse foi feito para fechar essas quatro brechas.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Como funciona (3 passos) ===== -->
+  <section id="como-funciona" class="py-20 md:py-28 bg-white text-navy">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center max-w-2xl mx-auto fade-up">
+        <p class="text-sky-600 font-semibold text-sm uppercase tracking-wider">Como funciona</p>
+        <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Do cadastro ao aviso de renovação em 3 passos</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-14">
+        <div class="fade-up bg-slate-50 rounded-2xl p-7 border border-slate-100">
+          <span class="inline-flex w-10 h-10 rounded-xl bg-sky-100 text-sky-600 font-display font-bold items-center justify-center">1</span>
+          <h3 class="font-display font-bold text-xl mt-5">Entre com sua carteira</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Importe leads, clientes e apólices por planilha (CSV) ou cadastre direto no sistema.</p>
+        </div>
+        <div class="fade-up bg-slate-50 rounded-2xl p-7 border border-slate-100">
+          <span class="inline-flex w-10 h-10 rounded-xl bg-sky-100 text-sky-600 font-display font-bold items-center justify-center">2</span>
+          <h3 class="font-display font-bold text-xl mt-5">Acompanhe o fluxo</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Do lead ao fechamento no funil; fechou a venda, a apólice e os boletos nascem automaticamente.</p>
+        </div>
+        <div class="fade-up bg-slate-50 rounded-2xl p-7 border border-slate-100">
+          <span class="inline-flex w-10 h-10 rounded-xl bg-sky-100 text-sky-600 font-display font-bold items-center justify-center">3</span>
+          <h3 class="font-display font-bold text-xl mt-5">Receba os avisos</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Alertas de apólice vencendo e resumo de boletos, para agir antes de perder a renovação.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Funcionalidades (só o que já funciona) ===== -->
+  <section id="funcionalidades" class="py-20 md:py-28 bg-slate-50 text-navy">
     <div class="max-w-6xl mx-auto px-5">
       <div class="text-center max-w-2xl mx-auto fade-up">
         <p class="text-sky-600 font-semibold text-sm uppercase tracking-wider">Funcionalidades</p>
-        <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Tudo que o corretor moderno precisa</h2>
-        <p class="text-slate-500 mt-4">Do cadastro do lead ao controle de apólices e renovações — o Synapse CRM cobre cada etapa da sua operação.</p>
+        <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Tudo que já funciona hoje no sistema</h2>
+        <p class="text-slate-500 mt-3">Sem promessa vazia — cada recurso abaixo faz parte da rotina diária do corretor no Synapse CRM.</p>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-14">
-        <!-- cards -->
-        <div class="fade-up group bg-slate-50 hover:bg-navy hover:text-white rounded-2xl p-7 transition-all duration-300 border border-slate-100">
-          <div class="w-12 h-12 rounded-xl bg-sky-100 group-hover:bg-white/10 text-2xl flex items-center justify-center">🎯</div><h3 class="font-display font-bold text-xl mt-5">Gestão de Leads</h3><p class="text-sm text-slate-500 group-hover:text-slate-300 mt-2">Capture, organize e acompanhe seus leads do primeiro contato até o fechamento da apólice.</p>
+        <div class="fade-up bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-sky-100 text-xl flex items-center justify-center">🎯</div>
+          <h3 class="font-display font-bold text-lg mt-4">Leads e funil de vendas</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Capture, organize e acompanhe cada oportunidade até o fechamento.</p>
         </div>
-        <div class="fade-up group bg-slate-50 hover:bg-navy hover:text-white rounded-2xl p-7 transition-all duration-300 border border-slate-100">
-          <div class="w-12 h-12 rounded-xl bg-sky-100 group-hover:bg-white/10 text-2xl flex items-center justify-center">📋</div><h3 class="font-display font-bold text-xl mt-5">Controle de Apólices</h3><p class="text-sm text-slate-500 group-hover:text-slate-300 mt-2">Gerencie todas as apólices em um painel unificado, com alertas de renovação e vencimento.</p>
+        <div class="fade-up bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-sky-100 text-xl flex items-center justify-center">📋</div>
+          <h3 class="font-display font-bold text-lg mt-4">Controle de apólices</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Carteira inteira num painel, com aviso de renovação e vencimento.</p>
         </div>
-        <div class="fade-up group bg-slate-50 hover:bg-navy hover:text-white rounded-2xl p-7 transition-all duration-300 border border-slate-100">
-          <div class="w-12 h-12 rounded-xl bg-sky-100 group-hover:bg-white/10 text-2xl flex items-center justify-center">🤖</div><h3 class="font-display font-bold text-xl mt-5">SDR com IA</h3><p class="text-sm text-slate-500 group-hover:text-slate-300 mt-2">Agente de pré-atendimento via WhatsApp que qualifica leads automaticamente, 24 horas por dia.</p>
+        <div class="fade-up bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-sky-100 text-xl flex items-center justify-center">🧾</div>
+          <h3 class="font-display font-bold text-lg mt-4">Boletos automáticos</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Fechou a venda, as parcelas são geradas e você acompanha o que vence e o que atrasou.</p>
         </div>
-        <div class="fade-up group bg-slate-50 hover:bg-navy hover:text-white rounded-2xl p-7 transition-all duration-300 border border-slate-100">
-          <div class="w-12 h-12 rounded-xl bg-sky-100 group-hover:bg-white/10 text-2xl flex items-center justify-center">📊</div><h3 class="font-display font-bold text-xl mt-5">Relatórios & Funil</h3><p class="text-sm text-slate-500 group-hover:text-slate-300 mt-2">Visualize sua carteira, conversões e comissões em tempo real para tomar decisões mais inteligentes.</p>
+        <div class="fade-up bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-sky-100 text-xl flex items-center justify-center">💰</div>
+          <h3 class="font-display font-bold text-lg mt-4">Financeiro da corretora</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Comissão do mês, valores a receber e renovações próximas, sem conta na mão.</p>
         </div>
-        <div class="fade-up group bg-slate-50 hover:bg-navy hover:text-white rounded-2xl p-7 transition-all duration-300 border border-slate-100">
-          <div class="w-12 h-12 rounded-xl bg-sky-100 group-hover:bg-white/10 text-2xl flex items-center justify-center">💬</div><h3 class="font-display font-bold text-xl mt-5">Histórico de Contatos</h3><p class="text-sm text-slate-500 group-hover:text-slate-300 mt-2">Registre ligações, mensagens e propostas. Toda a conversa com o cliente em um só lugar.</p>
+        <div class="fade-up bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-sky-100 text-xl flex items-center justify-center">👤</div>
+          <h3 class="font-display font-bold text-lg mt-4">Cliente 360</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Histórico, apólices e boletos de cada cliente numa ficha só.</p>
         </div>
-        <div class="fade-up group bg-slate-50 hover:bg-navy hover:text-white rounded-2xl p-7 transition-all duration-300 border border-slate-100">
-          <div class="w-12 h-12 rounded-xl bg-sky-100 group-hover:bg-white/10 text-2xl flex items-center justify-center">📱</div>
-          <h3 class="font-display font-bold text-xl mt-5">Consórcio & mais</h3>
-          <p class="text-sm text-slate-500 group-hover:text-slate-300 mt-2">Consórcios, seguro celular, viagem e outras soluções para realizar seus planos com segurança.</p>
+        <div class="fade-up bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-sky-100 text-xl flex items-center justify-center">🛡️</div>
+          <h3 class="font-display font-bold text-lg mt-4">Tarefas e sinistros</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Retornos agendados e acompanhamento de sinistro dentro do mesmo sistema.</p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Diferenciais ===== -->
-  <section id="diferenciais" class="py-20 md:py-28 bg-navy-900">
-    <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-14 items-center">
-      <div class="fade-up">
-        <p class="text-sky-400 font-semibold text-sm uppercase tracking-wider">Por que o Synapse?</p>
-        <h2 class="text-3xl md:text-4xl font-extrabold mt-2 leading-tight">Um CRM, não uma planilha</h2>
-        <p class="text-slate-400 mt-4">O Synapse foi construído por quem entende do negócio de seguros. Cada funcionalidade foi pensada para o fluxo real do corretor — sem complicação.</p>
-
-        <div class="mt-8 space-y-5">
-          <div class="flex gap-4">
-            <span class="shrink-0 w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center">⚡</span><div><h3 class="font-semibold text-white">Rápido de configurar</h3><p class="text-sm text-slate-400 mt-1">Comece a usar em minutos. Sem instalação, sem TI, sem complicação.</p></div>
-          </div>
-          <div class="flex gap-4">
-            <span class="shrink-0 w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center">🔒</span><div><h3 class="font-semibold text-white">Seguro e confiável</h3><p class="text-sm text-slate-400 mt-1">Dados na nuvem com backup automático e conformidade com a LGPD.</p></div>
-          </div>
-          <div class="flex gap-4">
-            <span class="shrink-0 w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center">📱</span><div><h3 class="font-semibold text-white">Funciona em qualquer dispositivo</h3><p class="text-sm text-slate-400 mt-1">Acesse do computador, tablet ou celular onde você estiver.</p></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="fade-up glass rounded-3xl p-8 md:p-10">
-        <blockquote class="text-xl md:text-2xl font-display font-medium leading-relaxed text-white">
-          “A gente não vende apólice. A gente entrega <span class="text-sky-400">tranquilidade</span> para as famílias que confiam no Synapse.”
-        </blockquote>
-        <div class="mt-6 flex items-center gap-3">
-          <span class="w-11 h-11 rounded-full logo-slot"></span>
-          <div>
-            <p class="font-semibold text-white">Equipe Synapse CRM</p>
-            <p class="text-sm text-slate-400">Tecnologia para corretores</p>
+        <div class="fade-up bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm sm:col-span-2 lg:col-span-3">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+            <div class="w-11 h-11 rounded-xl bg-sky-100 text-xl flex items-center justify-center shrink-0">📥</div>
+            <div>
+              <h3 class="font-display font-bold text-lg">Importação por planilha (CSV)</h3>
+              <p class="text-sm text-slate-600 mt-1">Traga sua carteira atual de leads, clientes e apólices sem redigitar tudo.</p>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== Sobre ===== -->
-  <section id="sobre" class="py-20 md:py-28 bg-white text-navy">
-    <div class="max-w-5xl mx-auto px-5 text-center fade-up">
-      <p class="text-sky-600 font-semibold text-sm uppercase tracking-wider">Sobre o Synapse</p>
-      <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Construído para o corretor moderno</h2>
-      <p class="text-slate-500 mt-6 text-lg max-w-3xl mx-auto">
-        O Synapse CRM nasceu para eliminar as planilhas e os cadernos. Uma plataforma completa que organiza leads, apólices, boletos e o atendimento SDR — tudo integrado e acessível de qualquer lugar.
-      </p>
-      <div class="mt-12 grid sm:grid-cols-3 gap-6 max-w-3xl mx-auto">
-        <div class="rounded-2xl border border-slate-100 p-6"><p class="text-4xl font-extrabold text-sky-600">100%</p><p class="text-slate-500 mt-2 text-sm">na nuvem</p></div>
-        <div class="rounded-2xl border border-slate-100 p-6"><p class="text-4xl font-extrabold text-sky-600">IA</p><p class="text-slate-500 mt-2 text-sm">SDR integrado</p></div>
-        <div class="rounded-2xl border border-slate-100 p-6"><p class="text-4xl font-extrabold text-sky-600">LGPD</p><p class="text-slate-500 mt-2 text-sm">em conformidade</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Depoimentos ===== -->
-  <section id="depoimentos" class="py-20 md:py-28 bg-slate-50 text-navy">
-    <div class="max-w-6xl mx-auto px-5">
-      <div class="text-center max-w-2xl mx-auto fade-up">
-        <p class="text-sky-600 font-semibold text-sm uppercase tracking-wider">Depoimentos</p>
-        <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Corretores que já usam o Synapse</h2>
-      </div>
-      <div class="grid md:grid-cols-3 gap-6 mt-14">
-        <figure class="fade-up bg-white rounded-2xl p-7 border border-slate-100 shadow-sm">
-          <div class="text-sky-500">★★★★★</div>
-          <blockquote class="text-slate-600 mt-4">“Atendimento impecável. Resolveram meu seguro do carro rapidinho e ainda economizei. Super recomendo!”</blockquote>
-          <figcaption class="mt-5 font-semibold">Mariana S. — Corretora Autônoma</figcaption>
-        </figure>
-        <figure class="fade-up bg-white rounded-2xl p-7 border border-slate-100 shadow-sm">
-          <div class="text-sky-500">★★★★★</div>
-          <blockquote class="text-slate-600 mt-4">“Na hora do sinistro fiquei muito bem amparado. O Synapse me ajudou a resolver tudo rapidinho. Confiança total.”</blockquote>
-          <figcaption class="mt-5 font-semibold">Carlos E. — Corretor de Seguros</figcaption>
-        </figure>
-        <figure class="fade-up bg-white rounded-2xl p-7 border border-slate-100 shadow-sm">
-          <div class="text-sky-500">★★★★★</div>
-          <blockquote class="text-slate-600 mt-4">“Fiz o seguro de vida da minha família com elas. Explicaram tudo com calma e carinho. Nota 10!”</blockquote>
-          <figcaption class="mt-5 font-semibold">Juliana R. — Gerente Comercial</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Simulador de Seguros ===== -->
-  <section id="simulador" class="py-20 md:py-28 bg-white text-navy">
-    <div class="max-w-5xl mx-auto px-5">
-      <div class="text-center max-w-2xl mx-auto fade-up">
-        <span class="inline-block text-sky-600 font-semibold text-sm uppercase tracking-wider">Simulador</span>
-        <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Descubra em segundos quanto custa o seu seguro</h2>
-        <p class="text-slate-500 mt-4">Faça uma estimativa rápida e gratuita, sem compromisso. Depois nossa equipe te envia a cotação exata.</p>
-      </div>
-
-      <div class="mt-12 grid md:grid-cols-2 gap-8 items-start">
-        <form id="sim-form" class="fade-up bg-slate-50 border border-slate-200 rounded-3xl p-6 md:p-8 space-y-5">
-          <div>
-            <label class="text-sm font-semibold text-navy">Tipo de seguro</label>
-            <select id="sim-tipo" class="mt-1 w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-navy outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 transition">
-              <option value="AUTO">Seguro Auto</option>
-              <option value="MOTO">Seguro Moto</option>
-              <option value="VIDA">Seguro de Vida</option>
-              <option value="RESIDENCIAL">Seguro Residencial</option>
-              <option value="EMPRESARIAL">Seguro Empresarial</option>
-            </select>
-          </div>
-          <div id="sim-valor-field">
-            <label id="sim-valor-label" class="text-sm font-semibold text-navy">Valor do veículo (R$)</label>
-            <input id="sim-valor" type="number" min="0" step="500" inputmode="numeric" placeholder="Ex.: 60000" class="mt-1 w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-navy outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 transition" />
-          </div>
-          <div id="sim-idade-field">
-            <label class="text-sm font-semibold text-navy">Sua idade</label>
-            <input id="sim-idade" type="number" min="18" max="90" inputmode="numeric" placeholder="Ex.: 35" class="mt-1 w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-navy outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 transition" />
-          </div>
-          <button type="submit" class="w-full bg-navy hover:bg-navy-700 text-white font-semibold py-3.5 rounded-xl transition-colors">Calcular estimativa</button>
-          <p class="text-[11px] text-slate-400 text-center">Valor aproximado, apenas para orientação. A cotação final depende da análise da seguradora.</p>
-        </form>
-
-        <div id="sim-result" class="fade-up hidden bg-navy text-white rounded-3xl p-6 md:p-8"></div>
-        <div id="sim-placeholder" class="fade-up rounded-3xl border-2 border-dashed border-slate-200 p-8 text-center flex flex-col items-center justify-center min-h-[280px]">
-          <div class="text-4xl mb-3">🧮</div>
-          <p class="font-semibold text-slate-500">Sua estimativa aparece aqui</p>
-          <p class="text-sm mt-1 text-slate-400">Preencha os dados e clique em calcular.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Cotação / Contato ===== -->
-  <section id="cotacao" class="py-20 md:py-28 hero-gradient relative overflow-hidden">
+  <!-- ===== Piloto (Oferta + Formulário) ===== -->
+  <section id="piloto" class="py-20 md:py-28 hero-gradient relative overflow-hidden">
     <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl"></div>
     <div id="contato" class="max-w-5xl mx-auto px-5 relative grid md:grid-cols-2 gap-12 items-center">
       <div class="fade-up">
-        <h2 class="text-3xl md:text-4xl font-extrabold leading-tight">Experimente o Synapse <span class="text-sky-500">gratuitamente</span></h2>
-        <p class="text-slate-300 mt-4">Preencha os dados e nossa equipe entra em contato para mostrar o CRM em ação. Rápido, gratuito e sem enrolação.</p>
+        <p class="text-sky-400 font-semibold text-sm uppercase tracking-wider">Piloto gratuito</p>
+        <h2 class="text-3xl md:text-4xl font-extrabold leading-tight mt-2">
+          Piloto de 30 dias, com a sua carteira de verdade
+        </h2>
+        <p class="text-slate-300 mt-4 leading-relaxed">
+          Nada de demonstração com dado inventado. No piloto, você usa o Synapse com seus clientes e apólices reais por 30 dias, sem cartão. A gente importa sua carteira com você e acompanha o uso. Se não fizer sentido, você sai sem pagar nada.
+        </p>
 
         <ul class="mt-8 space-y-3 text-slate-300 text-sm">
-          <li class="flex items-center gap-3"><span class="text-sky-400">✓</span> Demo personalizada em até 24h</li>
-          <li class="flex items-center gap-3"><span class="text-sky-400">✓</span> Sem necessidade de cartão de crédito</li>
-          <li class="flex items-center gap-3"><span class="text-sky-400">✓</span> Suporte humano incluso</li>
+          <li class="flex items-center gap-3"><span class="text-sky-400">✓</span> 30 dias com sua carteira real</li>
+          <li class="flex items-center gap-3"><span class="text-sky-400">✓</span> Importação assistida da sua planilha</li>
+          <li class="flex items-center gap-3"><span class="text-sky-400">✓</span> Sem cartão de crédito · Suporte humano</li>
         </ul>
 
-        <div class="mt-8 flex items-center gap-4 text-sm">
+        <div class="mt-8 flex flex-wrap items-center gap-4 text-sm">
           <a id="wa-side" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-white font-semibold">
             <span class="w-9 h-9 rounded-full bg-emerald-500 flex items-center justify-center">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38a9.86 9.86 0 0 0 4.74 1.2h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
             </span>
-            WhatsApp direto
+            Falar direto no WhatsApp
           </a>
-          <a href="https://synapse-eta-nine.vercel.app" target="_blank" rel="noopener" class="text-slate-300 hover:text-white underline underline-offset-4">Acessar o CRM</a>
+          <a href="https://synapse-eta-nine.vercel.app/login" target="_blank" rel="noopener" class="text-slate-300 hover:text-white underline underline-offset-4">Já tenho conta — entrar</a>
         </div>
       </div>
 
       <!-- Form -->
-      <form id="cotacao-form" class="fade-up glass rounded-3xl p-6 md:p-8 space-y-4">
-        <!-- Honeypot anti-spam: invisível para humanos, preenchido por bots -->
+      <form id="piloto-form" class="fade-up glass rounded-3xl p-6 md:p-8 space-y-4">
         <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
         <div>
           <label class="text-sm text-slate-300">Seu nome</label>
@@ -381,22 +329,52 @@
           <input name="telefone" required type="tel" placeholder="(11) 90000-0000" class="mt-1 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-400 outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-500/30 transition" />
         </div>
         <div>
-          <label class="text-sm text-slate-300">Qual seguro você comercializa?</label>
-          <select name="seguro" class="mt-1 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-500/30 transition">
-            <option class="text-navy" value="Seguro Auto" data-code="AUTO">Seguro Auto</option>
-            <option class="text-navy" value="Seguro de Vida" data-code="VIDA">Seguro de Vida</option>
-            <option class="text-navy" value="Seguro Residencial" data-code="RESIDENCIAL">Seguro Residencial</option>
-            <option class="text-navy" value="Seguro Empresarial" data-code="EMPRESARIAL">Seguro Empresarial</option>
-            <option class="text-navy" value="Seguro Moto" data-code="MOTO">Seguro Moto</option>
-            <option class="text-navy" value="Consórcio / Outros" data-code="CONSORCIO_SERVICOS">Consórcio / Outros</option>
+          <label class="text-sm text-slate-300">E-mail da corretora (opcional)</label>
+          <input name="email" type="email" placeholder="voce@corretora.com" class="mt-1 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-400 outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-500/30 transition" />
+        </div>
+        <div>
+          <label class="text-sm text-slate-300">Como é sua operação hoje?</label>
+          <select name="operacao" class="mt-1 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-500/30 transition">
+            <option class="text-navy" value="Corretor autônomo">Corretor autônomo</option>
+            <option class="text-navy" value="Corretora pequena (2 a 5 pessoas)">Corretora pequena (2 a 5 pessoas)</option>
+            <option class="text-navy" value="Corretora média (6+ pessoas)">Corretora média (6+ pessoas)</option>
           </select>
         </div>
         <div id="form-feedback" class="hidden text-xs rounded-xl p-3 text-center"></div>
         <button type="submit" class="w-full bg-sky-500 hover:bg-sky-600 text-white font-semibold py-3.5 rounded-xl transition-colors flex items-center justify-center gap-2">
-          Quero conhecer o Synapse
+          Quero o piloto de 30 dias
         </button>
-        <p class="text-[11px] text-slate-400 text-center">Ao enviar, nossa equipe recebe seu contato e entra em touch em breve.</p>
+        <p class="text-[11px] text-slate-400 text-center">Sem cartão de crédito. Retornamos para agendar a importação da sua carteira.</p>
       </form>
+    </div>
+  </section>
+
+  <!-- ===== Perguntas Frequentes ===== -->
+  <section id="faq" class="py-20 md:py-24 bg-white text-navy">
+    <div class="max-w-4xl mx-auto px-5">
+      <div class="text-center fade-up">
+        <p class="text-sky-600 font-semibold text-sm uppercase tracking-wider">Perguntas frequentes</p>
+        <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Dúvidas sobre o Synapse</h2>
+      </div>
+
+      <div class="mt-12 space-y-4">
+        <div class="fade-up rounded-2xl border border-slate-200 p-6">
+          <h3 class="font-display font-bold text-lg">Preciso instalar alguma coisa?</h3>
+          <p class="text-sm text-slate-600 mt-2">Não. É na nuvem, funciona no computador e no celular.</p>
+        </div>
+        <div class="fade-up rounded-2xl border border-slate-200 p-6">
+          <h3 class="font-display font-bold text-lg">Já tenho planilha. Perco tudo?</h3>
+          <p class="text-sm text-slate-600 mt-2">Não. Leads, clientes e apólices entram por importação de planilha (CSV).</p>
+        </div>
+        <div class="fade-up rounded-2xl border border-slate-200 p-6">
+          <h3 class="font-display font-bold text-lg">Serve para corretor autônomo ou só para corretora grande?</h3>
+          <p class="text-sm text-slate-600 mt-2">Foi feito para autônomo e corretora pequena que hoje controla tudo em planilha e WhatsApp.</p>
+        </div>
+        <div class="fade-up rounded-2xl border border-slate-200 p-6">
+          <h3 class="font-display font-bold text-lg">E depois dos 30 dias?</h3>
+          <p class="text-sm text-slate-600 mt-2">Você decide com base no uso real. Sem cartão no piloto, sem cobrança surpresa.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -406,57 +384,35 @@
       <div class="grid md:grid-cols-3 gap-10">
         <div>
           <a href="#topo" class="flex items-center gap-2.5">
-            <span class="w-10 h-10 logo-slot"></span>
+            <span class="w-10 h-10 rounded-xl overflow-hidden logo-slot"></span>
             <span class="font-display font-extrabold text-lg">Synapse <span class="text-sky-500 font-semibold">CRM</span></span>
           </a>
-          <p class="text-slate-400 text-sm mt-4 max-w-xs">Tranquilidade e proteção para você e sua família. Tecnologia para corretores há mais de 8 anos.</p>
+          <p class="text-slate-400 text-sm mt-4 max-w-xs">CRM feito para corretores de seguros controlarem leads, apólices, boletos e financeiro sem depender de planilhas.</p>
         </div>
         <div>
           <h4 class="font-semibold text-white">Navegação</h4>
           <ul class="mt-4 space-y-2 text-sm text-slate-400">
-            <li><a href="#seguros" class="hover:text-white">Seguros</a></li>
-            <li><a href="#diferenciais" class="hover:text-white">Diferenciais</a></li>
-            <li><a href="#sobre" class="hover:text-white">Sobre</a></li>
-            <li><a href="#cotacao" class="hover:text-white">Fazer cotação</a></li>
+            <li><a href="#como-funciona" class="hover:text-white">Como funciona</a></li>
+            <li><a href="#funcionalidades" class="hover:text-white">Funcionalidades</a></li>
+            <li><a href="#piloto" class="hover:text-white">Piloto 30 dias</a></li>
+            <li><a href="#faq" class="hover:text-white">Perguntas frequentes</a></li>
           </ul>
         </div>
         <div>
           <h4 class="font-semibold text-white">Fale com a gente</h4>
           <ul class="mt-4 space-y-3 text-sm text-slate-400">
-            <li><a id="wa-footer" href="#" target="_blank" rel="noopener" class="hover:text-white inline-flex items-center gap-2">📱 WhatsApp</a></li>
-            <li><a href="https://synapse-eta-nine.vercel.app" target="_blank" rel="noopener" class="hover:text-white inline-flex items-center gap-2">🌐 Acessar o CRM</a></li>
-            <li><a href="mailto:contato@synapse.app" class="hover:text-white inline-flex items-center gap-2">✉️ contato@synapse.app</a></li>
+            <li><a id="wa-footer" href="#" target="_blank" rel="noopener" class="hover:text-white inline-flex items-center gap-2">WhatsApp</a></li>
+            <li><a href="https://synapse-eta-nine.vercel.app/login" target="_blank" rel="noopener" class="hover:text-white inline-flex items-center gap-2">Acessar o Synapse CRM</a></li>
+            <li><a href="mailto:contato@synapse.app" class="hover:text-white inline-flex items-center gap-2">contato@synapse.app</a></li>
           </ul>
         </div>
       </div>
       <div class="mt-12 pt-6 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-slate-500">
         <p>© <span id="ano"></span> Synapse CRM. Todos os direitos reservados.</p>
-        <p>Feito com 💙 para o corretor moderno.</p>
+        <p>Feito para corretores de seguros.</p>
       </div>
     </div>
   </footer>
-
-  <!-- ===== Synapse SDR — assistente/chat no site (sem WhatsApp) ===== -->
-  <div id="sdr-root" class="fixed bottom-5 left-5 z-50 flex flex-col items-start gap-3">
-    <div id="sdr-panel" class="hidden w-[350px] max-w-[calc(100vw-2.5rem)] h-[520px] max-h-[75vh] rounded-2xl bg-navy-900 border border-white/10 shadow-2xl flex-col overflow-hidden">
-      <div class="flex items-center gap-3 px-4 py-3 bg-gradient-to-r from-sky-600 to-indigo-600 text-white">
-        <div class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center text-lg">🤖</div>
-        <div class="flex-1 min-w-0">
-          <p class="font-semibold text-sm leading-tight">Assistente Synapse</p>
-          <p class="text-[11px] text-sky-100 leading-tight">Responde na hora · qualifica seu atendimento</p>
-        </div>
-        <button id="sdr-close" type="button" aria-label="Fechar" class="text-white/80 hover:text-white text-2xl leading-none">&times;</button>
-      </div>
-      <div id="sdr-messages" class="flex-1 overflow-y-auto px-3 py-4 space-y-3 text-sm"></div>
-      <form id="sdr-form" class="flex items-center gap-2 p-3 border-t border-white/10">
-        <input id="sdr-input" type="text" autocomplete="off" placeholder="Digite sua mensagem..." class="flex-1 bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-sky-500" />
-        <button type="submit" aria-label="Enviar" class="w-10 h-10 rounded-xl bg-sky-500 hover:bg-sky-600 text-white flex items-center justify-center shrink-0 text-lg">&#10148;</button>
-      </form>
-    </div>
-    <button id="sdr-launcher" type="button" aria-label="Abrir assistente Synapse" class="group flex items-center gap-2 h-14 pl-4 pr-5 rounded-full bg-sky-500 hover:bg-sky-600 shadow-lg text-white font-semibold transition-transform hover:scale-105">
-      <span class="text-2xl">💬</span><span class="text-sm">Fale com o assistente</span>
-    </button>
-  </div>
 
   <!-- ===== WhatsApp flutuante ===== -->
   <a id="wa-float" href="#" target="_blank" rel="noopener" aria-label="WhatsApp" class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 shadow-lg flex items-center justify-center transition-transform hover:scale-105">
@@ -464,91 +420,61 @@
   </a>
 
   <script>
-    // ==== CONFIGURE AQUI: número de WhatsApp da corretora (formato internacional, só dígitos) ====
-    const WHATSAPP = '5511952170123'; // número de contato do Synapse
-
-        // ==== ENDEREÇOS DO SYNAPSE CRM ====
+    const WHATSAPP = '5511952170123';
     const PROD_CRM = 'https://synapse-eta-nine.vercel.app';
     const LOCAL_CRM = 'http://localhost:3000';
-    // Se a página estiver rodando em localhost ou se for arquivo local, você pode apontar para LOCAL_CRM
     const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
     const CRM_URL = isLocal ? LOCAL_CRM : PROD_CRM;
 
-    // Injeta o logo SVG em todos os slots
     const logoSvg = document.getElementById('logo-mark').innerHTML;
     document.querySelectorAll('.logo-slot').forEach((el) => { el.innerHTML = logoSvg; });
-
-    // Ano do rodapé
     document.getElementById('ano').textContent = new Date().getFullYear();
 
-    // Links de WhatsApp
     const waBase = 'https://wa.me/' + WHATSAPP + '?text=';
-    const msgPadrao = encodeURIComponent('Olá! Vim pelo site e gostaria de fazer uma cotação de seguro. 🙂');
-    ['wa-hero', 'wa-side', 'wa-footer', 'wa-float'].forEach((id) => {
+    const msgPadrao = encodeURIComponent('Olá! Quero testar o Synapse CRM no piloto de 30 dias.');
+    ['wa-side', 'wa-footer', 'wa-float'].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.href = waBase + msgPadrao;
     });
 
-    // ===== Configuração da página (campanha/marca) =====
-    // Padrão local. Quando o painel do CRM estiver publicado, ele sobrescreve isto.
-    const LP_CONFIG_DEFAULT = {
-      campaign: {
-        enabled: true,
-        text: 'Faça uma simulação rápida e receba uma condição especial 🚗',
-        link: '#simulador',
-      },
-    };
+    (async function loadCampaign() {
+      try {
+        const res = await fetch(CRM_URL + '/api/public/landing');
+        if (!res.ok) return;
+        const cfg = await res.json();
+        const c = (cfg && cfg.campaign) || {};
+        if (c.enabled && c.text) {
+          const bar = document.getElementById('campaign-bar');
+          const txt = document.getElementById('campaign-text');
+          txt.textContent = c.text;
+          bar.href = c.link || '#piloto';
+          bar.classList.remove('hidden');
+          bar.classList.add('flex');
+        }
+      } catch { /* silencioso */ }
+    })();
 
-    function applyConfig(cfg) {
-      const bar = document.getElementById('campaign-bar');
-      const txt = document.getElementById('campaign-text');
-      if (!bar || !txt) return;
-      const c = (cfg && cfg.campaign) || {};
-      if (c.enabled && c.text) {
-        txt.textContent = c.text;
-        bar.href = c.link || '#cotacao';
-        bar.classList.remove('hidden');
-        bar.classList.add('flex');
-      } else {
-        bar.classList.add('hidden');
-        bar.classList.remove('flex');
-      }
-    }
-
-    // Aplica o padrão na hora e tenta buscar a versão do painel (se já existir).
-    applyConfig(LP_CONFIG_DEFAULT);
-    fetch(CRM_URL + '/api/public/landing')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data) => { if (data) applyConfig(data); })
-      .catch(() => {});
-
-    // Formulário -> cria lead no CRM Synapse e abre o WhatsApp com feedback em tempo real
-    document.getElementById('cotacao-form').addEventListener('submit', async function (e) {
+    document.getElementById('piloto-form').addEventListener('submit', async function (e) {
       e.preventDefault();
       const f = e.target;
       const submitBtn = f.querySelector('button[type="submit"]');
       const feedback = document.getElementById('form-feedback');
-      const seguroOption = f.seguro.options[f.seguro.selectedIndex];
-      const seguroLabel = seguroOption.value;
-      const seguroCode = seguroOption.getAttribute('data-code') || 'AUTO';
 
-      // Estado de carregamento no botão
       submitBtn.disabled = true;
       const originalBtnText = submitBtn.innerHTML;
-      submitBtn.innerHTML = '<span class="inline-block animate-pulse">⏳ Registrando no CRM Synapse...</span>';
+      submitBtn.innerHTML = '<span class="inline-block animate-pulse">Enviando pedido do piloto...</span>';
       feedback.className = 'hidden';
 
       let leadCreated = false;
       let errorMsg = '';
 
-      // Tenta enviar para o CRM (prioriza a URL ativa e tenta fallback local/remoto)
       const endpointsToTry = [
         CRM_URL + '/api/public/leads',
         (CRM_URL === LOCAL_CRM ? PROD_CRM : LOCAL_CRM) + '/api/public/leads'
       ];
 
       for (const endpoint of endpointsToTry) {
-        if (f.website.value) break; // Honeypot anti-bot
+        if (f.website.value) break;
         try {
           const res = await fetch(endpoint, {
             method: 'POST',
@@ -557,312 +483,62 @@
               name: f.nome.value,
               phone: f.telefone.value,
               email: f.email && f.email.value ? f.email.value : null,
-              interest: seguroCode,
-              interestLabel: seguroLabel,
+              interest: 'AUTO',
+              interestLabel: 'Piloto 30 dias (' + f.operacao.value + ')',
+              message: 'Perfil informado na LP: ' + f.operacao.value,
               website: f.website.value,
             }),
           });
-
           const data = await res.json().catch(() => ({}));
-
           if (res.ok) {
             leadCreated = true;
             break;
           } else {
             errorMsg = data.error || ('Erro ' + res.status);
           }
-        } catch (err) {
+        } catch {
           errorMsg = 'Servidor do CRM inacessível';
         }
       }
 
-      // Feedback visual na tela
       if (leadCreated) {
         feedback.className = 'bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs rounded-xl p-3 text-center';
-        feedback.innerHTML = '✅ <strong>Lead cadastrado com sucesso no Synapse CRM!</strong><br><span class="text-slate-300">Abrindo seu WhatsApp em instantes...</span>';
+        feedback.innerHTML = '<strong>Pedido registrado!</strong><br><span class="text-slate-300">Abrindo o WhatsApp para combinarmos a importação da sua carteira...</span>';
       } else {
         feedback.className = 'bg-amber-500/20 border border-amber-500/40 text-amber-200 text-xs rounded-xl p-3 text-center';
-        feedback.innerHTML = '⚠️ <strong>Aviso:</strong> ' + errorMsg + '.<br><span class="text-slate-300">Redirecionando direto para o WhatsApp...</span>';
+        feedback.innerHTML = '<strong>Aviso:</strong> ' + errorMsg + '.<br><span class="text-slate-300">Redirecionando para o WhatsApp...</span>';
       }
 
-      // Prepara mensagem do WhatsApp
       const msg =
-        'Olá! Tenho interesse no Synapse CRM. 🙂%0A%0A' +
+        'Olá! Quero o piloto de 30 dias do Synapse CRM.%0A%0A' +
         '*Nome:* ' + encodeURIComponent(f.nome.value) + '%0A' +
         '*WhatsApp:* ' + encodeURIComponent(f.telefone.value) + '%0A' +
         (f.email && f.email.value ? ('*E-mail:* ' + encodeURIComponent(f.email.value) + '%0A') : '') +
-        '*Segmento:* ' + encodeURIComponent(seguroLabel);
+        '*Operação:* ' + encodeURIComponent(f.operacao.value);
 
-      // Redireciona com pequeno atraso para o usuário ver o feedback
       setTimeout(() => {
         window.open(waBase + msg, '_blank');
         submitBtn.disabled = false;
         submitBtn.innerHTML = originalBtnText;
-        if (leadCreated) {
-          f.reset();
-        }
-      }, leadCreated ? 1200 : 2500);
+        if (leadCreated) f.reset();
+      }, leadCreated ? 1200 : 2200);
     });
 
-    // ===== Simulador de seguros (estimativa + captura de lead) =====
-    (function () {
-      const form = document.getElementById('sim-form');
-      if (!form) return;
-      const tipoEl = document.getElementById('sim-tipo');
-      const valorEl = document.getElementById('sim-valor');
-      const idadeEl = document.getElementById('sim-idade');
-      const valorLabel = document.getElementById('sim-valor-label');
-      const idadeField = document.getElementById('sim-idade-field');
-      const result = document.getElementById('sim-result');
-      const placeholder = document.getElementById('sim-placeholder');
-
-      const CFG = {
-        AUTO:        { label: 'Seguro Auto',        valorLabel: 'Valor do veículo (R$)',  idade: true,  rate: 0.05,   floor: 800, spread: 0.12, period: 'ano' },
-        MOTO:        { label: 'Seguro Moto',        valorLabel: 'Valor da moto (R$)',     idade: true,  rate: 0.07,   floor: 500, spread: 0.12, period: 'ano' },
-        VIDA:        { label: 'Seguro de Vida',     valorLabel: 'Capital segurado (R$)',  idade: true,  vida: true,               spread: 0.15, period: 'mês' },
-        RESIDENCIAL: { label: 'Seguro Residencial', valorLabel: 'Valor do imóvel (R$)',   idade: false, rate: 0.0025, floor: 300, spread: 0.15, period: 'ano' },
-        EMPRESARIAL: { label: 'Seguro Empresarial', valorLabel: 'Faturamento anual (R$)', idade: false, rate: 0.005,  floor: 800, spread: 0.20, period: 'ano' },
-      };
-
-      const brl = (n) => n.toLocaleString('pt-br', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
-
-      function ageFactor(age) {
-        if (!age || age < 25) return 1.8;
-        if (age <= 30) return 1.3;
-        if (age <= 60) return 1.0;
-        return 1.15;
-      }
-      function vidaFactor(age) {
-        if (!age || age < 30) return 0.25;
-        if (age <= 40) return 0.4;
-        if (age <= 50) return 0.7;
-        if (age <= 60) return 1.2;
-        return 2.0;
-      }
-
-      function applyType() {
-        const cfg = CFG[tipoEl.value];
-        valorLabel.textContent = cfg.valorLabel;
-        idadeField.classList.toggle('hidden', !cfg.idade);
-      }
-
-      function estimate() {
-        const cfg = CFG[tipoEl.value];
-        const valor = parseFloat(valorEl.value) || 0;
-        const idade = parseInt(idadeEl.value, 10) || 0;
-        let base;
-        if (cfg.vida) {
-          base = (valor / 1000) * vidaFactor(idade); // mensal
-        } else {
-          base = valor * cfg.rate * (cfg.idade ? ageFactor(idade) : 1);
-          if (base < cfg.floor) base = cfg.floor;
-        }
-        const min = Math.round(base * (1 - cfg.spread));
-        const max = Math.round(base * (1 + cfg.spread));
-        return { min, max, cfg, valor, idade };
-      }
-
-      function showResult(r) {
-        placeholder.classList.add('hidden');
-        result.classList.remove('hidden');
-        result.classList.add('in');
-        result.innerHTML =
-          '<p class="text-sky-300 text-sm font-semibold uppercase tracking-wider">Estimativa · ' + r.cfg.label + '</p>' +
-          '<p class="text-3xl md:text-4xl font-extrabold mt-3 leading-tight">' + brl(r.min) + ' <span class="text-slate-400 text-xl font-semibold">a</span> ' + brl(r.max) + '</p>' +
-          '<p class="text-slate-300 mt-1">por ' + r.cfg.period + '</p>' +
-          '<div class="mt-6 pt-6 border-t border-white/10">' +
-          '  <p class="font-semibold text-white">Quer a cotação exata?</p>' +
-          '  <p class="text-slate-300 text-sm mt-1">Deixe seu contato — enviamos o valor real e as melhores condições.</p>' +
-          '  <input id="sim-nome" type="text" placeholder="Seu nome" class="mt-4 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-400 outline-none focus:border-sky-500" />' +
-          '  <input id="sim-fone" type="tel" placeholder="Seu WhatsApp" class="mt-3 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-400 outline-none focus:border-sky-500" />' +
-          '  <div id="sim-feedback" class="hidden"></div>' +
-          '  <button id="sim-cta" type="button" class="mt-3 w-full bg-sky-500 hover:bg-sky-600 text-white font-semibold py-3.5 rounded-xl transition-colors">Receber cotação exata</button>' +
-          '</div>';
-        document.getElementById('sim-cta').addEventListener('click', () => sendLead(r));
-      }
-
-      async function sendLead(r) {
-        const nome = document.getElementById('sim-nome').value.trim();
-        const fone = document.getElementById('sim-fone').value.trim();
-        const fb = document.getElementById('sim-feedback');
-        const cta = document.getElementById('sim-cta');
-        if (!nome || !fone) {
-          fb.className = 'bg-amber-500/20 border border-amber-500/40 text-amber-200 text-xs rounded-xl p-3 text-center mt-3';
-          fb.textContent = 'Preencha seu nome e WhatsApp.';
-          return;
-        }
-        cta.disabled = true;
-        const originalTxt = cta.innerHTML;
-        cta.innerHTML = '⏳ Registrando...';
-
-        const resumo = 'Simulação ' + r.cfg.label + ' · ' + r.cfg.valorLabel.replace(' (R$)', '') + ': ' + brl(r.valor) +
-          (r.cfg.idade ? (' · Idade: ' + (r.idade || '-')) : '') +
-          ' · Estimativa: ' + brl(r.min) + ' a ' + brl(r.max) + '/' + r.cfg.period;
-
-        let ok = false;
-        try {
-          const res = await fetch(CRM_URL + '/api/public/leads', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              name: nome,
-              phone: fone,
-              interest: tipoEl.value,
-              interestLabel: r.cfg.label + ' (Simulador)',
-              message: resumo,
-            }),
-          });
-          ok = res.ok;
-        } catch (err) { ok = false; }
-
-        if (ok) {
-          fb.className = 'bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs rounded-xl p-3 text-center mt-3';
-          fb.innerHTML = '✅ Recebemos seu contato! Abrindo o WhatsApp...';
-        } else {
-          fb.className = 'bg-amber-500/20 border border-amber-500/40 text-amber-200 text-xs rounded-xl p-3 text-center mt-3';
-          fb.innerHTML = '⚠️ Não foi possível registrar agora. Redirecionando para o WhatsApp...';
-        }
-
-        const msg = 'Olá! Fiz uma simulação no site. 🙂%0A%0A' +
-          '*Nome:* ' + encodeURIComponent(nome) + '%0A' +
-          '*WhatsApp:* ' + encodeURIComponent(fone) + '%0A' +
-          '*' + encodeURIComponent(resumo) + '*';
-        setTimeout(() => {
-          window.open(waBase + msg, '_blank');
-          cta.disabled = false;
-          cta.innerHTML = originalTxt;
-        }, ok ? 1200 : 2200);
-      }
-
-      tipoEl.addEventListener('change', applyType);
-      form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const valor = parseFloat(valorEl.value) || 0;
-        if (valor <= 0) {
-          valorEl.focus();
-          valorEl.classList.add('border-red-400');
-          setTimeout(() => valorEl.classList.remove('border-red-400'), 1500);
-          return;
-        }
-        showResult(estimate());
-      });
-
-      applyType();
-    })();
-
-    // Header com fundo ao rolar
     const header = document.getElementById('site-header');
-    const onScroll = () => header.classList.toggle('bg-navy-900/95', window.scrollY > 20) && header.classList.toggle('backdrop-blur', window.scrollY > 20);
     window.addEventListener('scroll', () => {
       if (window.scrollY > 20) { header.classList.add('bg-navy-900/95', 'backdrop-blur', 'shadow-lg'); }
       else { header.classList.remove('bg-navy-900/95', 'backdrop-blur', 'shadow-lg'); }
     });
 
-    // Menu mobile
     const menuBtn = document.getElementById('menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
     mobileMenu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
 
-    // Animação fade-up ao entrar na viewport
     const io = new IntersectionObserver((entries) => {
       entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add('in'); io.unobserve(entry.target); } });
     }, { threshold: 0.12 });
     document.querySelectorAll('.fade-up').forEach((el) => io.observe(el));
-
-    // ===== Synapse SDR — chat de qualificação no site (usa /api/sdr/web, sem WhatsApp) =====
-    (function () {
-      const panel = document.getElementById('sdr-panel');
-      const launcher = document.getElementById('sdr-launcher');
-      const closeBtn = document.getElementById('sdr-close');
-      const messages = document.getElementById('sdr-messages');
-      const form = document.getElementById('sdr-form');
-      const input = document.getElementById('sdr-input');
-      const SDR_ENDPOINT = CRM_URL + '/api/sdr/web';
-      let sessionId = '';
-      let started = false;
-      let sending = false;
-
-      function bubble(role, text) {
-        const wrap = document.createElement('div');
-        wrap.className = role === 'user' ? 'flex justify-end' : 'flex justify-start';
-        const b = document.createElement('div');
-        b.className = role === 'user'
-          ? 'max-w-[80%] rounded-2xl rounded-br-sm bg-sky-500 text-white px-3 py-2 whitespace-pre-line'
-          : 'max-w-[80%] rounded-2xl rounded-bl-sm bg-white/10 text-slate-100 px-3 py-2 whitespace-pre-line';
-        b.textContent = text;
-        wrap.appendChild(b);
-        messages.appendChild(wrap);
-        messages.scrollTop = messages.scrollHeight;
-      }
-
-      function typing() {
-        const wrap = document.createElement('div');
-        wrap.className = 'flex justify-start';
-        wrap.id = 'sdr-typing';
-        wrap.innerHTML = '<div class="rounded-2xl rounded-bl-sm bg-white/10 text-slate-300 px-3 py-2 text-xs">digitando…</div>';
-        messages.appendChild(wrap);
-        messages.scrollTop = messages.scrollHeight;
-      }
-      function clearTyping() {
-        const t = document.getElementById('sdr-typing');
-        if (t) t.remove();
-      }
-
-      function openPanel() {
-        panel.classList.remove('hidden');
-        panel.classList.add('flex');
-        input.focus();
-        if (!started) {
-          started = true;
-          bubble('bot', 'Olá! 👋 Sou o assistente virtual da Synapse. Posso te fazer algumas perguntas rápidas para direcionar seu atendimento?\n\nMe mande um "oi" para começarmos. 🙂');
-        }
-      }
-      function closePanel() {
-        panel.classList.add('hidden');
-        panel.classList.remove('flex');
-      }
-
-      launcher.addEventListener('click', () => {
-        if (panel.classList.contains('hidden')) openPanel(); else closePanel();
-      });
-      closeBtn.addEventListener('click', closePanel);
-
-      form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        const text = input.value.trim();
-        if (!text || sending) return;
-        sending = true;
-        input.value = '';
-        bubble('user', text);
-        typing();
-        try {
-          const res = await fetch(SDR_ENDPOINT, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ sessionId, message: text }),
-          });
-          const data = await res.json().catch(() => ({}));
-          clearTyping();
-          if (res.ok && data.reply) {
-            if (data.sessionId) sessionId = data.sessionId;
-            bubble('bot', data.reply);
-            if (data.done) {
-              bubble('bot', '✅ Prontinho! Seus dados foram registrados. Um de nossos corretores entrará em contato em breve. 🙌');
-              input.disabled = true;
-              form.querySelector('button[type="submit"]').disabled = true;
-            }
-          } else {
-            bubble('bot', '⚠️ Ops, tive um problema para responder agora. Tente novamente em instantes.');
-          }
-        } catch (err) {
-          clearTyping();
-          bubble('bot', '⚠️ Não consegui me conectar agora. Verifique sua conexão e tente de novo.');
-        } finally {
-          sending = false;
-        }
-      });
-    })();
   </script>
 </body>
 </html>
