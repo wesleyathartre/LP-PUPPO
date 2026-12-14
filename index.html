@@ -92,11 +92,6 @@
   <section id="topo" class="hero-gradient relative overflow-hidden pt-28 md:pt-36 pb-20 md:pb-28">
     <div class="absolute -top-24 -right-24 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl"></div>
     <div class="max-w-6xl mx-auto px-5 relative">
-      <!-- Faixa de campanha editável pelo CRM (Minha Página) -->
-      <a id="campaign-bar" href="#piloto" class="hidden group mb-8 md:mb-10 rounded-2xl bg-sky-500/15 border border-sky-400/30 px-5 py-3 items-center justify-center gap-3 text-center hover:bg-sky-500/25 transition-colors">
-        <span id="campaign-text" class="text-sm md:text-base font-semibold text-white"></span>
-      </a>
-
       <div class="grid md:grid-cols-2 gap-12 items-center">
         <div>
           <span class="inline-flex items-center gap-2 glass text-sky-300 text-xs font-semibold px-3 py-1.5 rounded-full mb-6">
@@ -436,23 +431,6 @@
       const el = document.getElementById(id);
       if (el) el.href = waBase + msgPadrao;
     });
-
-    (async function loadCampaign() {
-      try {
-        const res = await fetch(CRM_URL + '/api/public/landing');
-        if (!res.ok) return;
-        const cfg = await res.json();
-        const c = (cfg && cfg.campaign) || {};
-        if (c.enabled && c.text) {
-          const bar = document.getElementById('campaign-bar');
-          const txt = document.getElementById('campaign-text');
-          txt.textContent = c.text;
-          bar.href = c.link || '#piloto';
-          bar.classList.remove('hidden');
-          bar.classList.add('flex');
-        }
-      } catch { /* silencioso */ }
-    })();
 
     document.getElementById('piloto-form').addEventListener('submit', async function (e) {
       e.preventDefault();
